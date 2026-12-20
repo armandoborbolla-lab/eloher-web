@@ -3,20 +3,19 @@ import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
   title: "Contacto y Ubicación",
-  description: "Agenda tu cita en EloHer Spa boutique, Monterrey. Lun–Vie 8:30 am–7 pm, Sáb 9 am–4 pm. Escríbenos y respondemos en menos de 24 horas.",
+  description: "Agenda tu cita en EloHer Spa boutique, Monterrey. Atención con cita previa. Escríbenos y respondemos en menos de 24 horas.",
   keywords: [
     "agendar cita spa Monterrey",
     "reservar spa Monterrey",
     "reservar masaje Monterrey",
     "contacto spa Monterrey",
-    "horarios spa Monterrey",
     "spa cerca de mí Monterrey",
     "día de spa Monterrey cita",
   ],
   alternates: { canonical: "https://eloher.com.mx/contacto" },
   openGraph: {
     title: "Contacto — EloHer Spa Monterrey",
-    description: "Agenda tu cita en Monterrey. Lun–Vie 8:30 am–7 pm, Sáb 9 am–4 pm.",
+    description: "Agenda tu cita en Monterrey. Atención con cita previa.",
     url: "https://eloher.com.mx/contacto",
   },
 };
@@ -39,12 +38,6 @@ const info = [
     value: "hola@eloher.com.mx",
     href: "mailto:hola@eloher.com.mx",
   },
-];
-
-const hours = [
-  { day: "Lunes – Viernes", time: "8:30 am – 7:00 pm" },
-  { day: "Sábado", time: "9:00 am – 4:00 pm" },
-  { day: "Domingo", time: "Bajo reservación" },
 ];
 
 export default function ContactoPage() {
@@ -121,26 +114,9 @@ export default function ContactoPage() {
               </div>
             </div>
 
-            {/* Hours */}
-            <div>
-              <h3
-                className="text-2xl text-sage-dark mb-5"
-                style={{ fontFamily: "var(--font-cormorant), Georgia, serif" }}
-              >
-                Horarios
-              </h3>
-              <div className="flex flex-col gap-3">
-                {hours.map((h) => (
-                  <div
-                    key={h.day}
-                    className="flex justify-between items-center border-b border-sage-pale pb-3 last:border-0"
-                  >
-                    <span className="text-sm text-[#555]">{h.day}</span>
-                    <span className="text-sm font-medium text-sage-dark">{h.time}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
+            <p className="text-sm text-[#555]">
+              Atención con cita previa. Escríbenos por WhatsApp.
+            </p>
 
           </div>
         </div>

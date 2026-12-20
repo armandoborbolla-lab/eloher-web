@@ -48,7 +48,6 @@ export const metadata: Metadata = {
     "tratamiento facial Monterrey",
     "tratamientos corporales Monterrey",
     "drenaje linfático Monterrey",
-    "tratamiento reductivo Monterrey",
     "contorno corporal Monterrey",
     "spa relajación Monterrey",
     "día de spa Monterrey",
@@ -97,10 +96,6 @@ const jsonLd = {
     addressRegion: "Nuevo León",
     addressCountry: "MX",
   },
-  openingHoursSpecification: [
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday","Friday"], opens: "08:30", closes: "19:00" },
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday"], opens: "09:00", closes: "16:00" },
-  ],
   telephone: "+528180824126",
   email: "hola@eloher.com.mx",
   priceRange: "$$",

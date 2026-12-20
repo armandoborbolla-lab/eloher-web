@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Servicios y Precios",
-  description: "Faciales, masajes y tratamientos corporales en Monterrey. Détox facial, masaje aromaterapéutico, drenaje linfático, reductivo y más. Precios desde $200.",
+  description: "Faciales, masajes y tratamientos corporales en Monterrey. Détox facial, masaje aromaterapéutico, drenaje linfático y más. Precios desde $200.",
   keywords: [
     "servicios spa Monterrey",
     "precios spa Monterrey",
@@ -17,10 +17,7 @@ export const metadata: Metadata = {
     "masaje aromaterapéutico Monterrey",
     "masaje de espalda Monterrey",
     "drenaje linfático Monterrey",
-    "tratamiento reductivo Monterrey",
-    "reductivo abdomen Monterrey",
     "contorno corporal Monterrey",
-    "aparatología corporal Monterrey",
     "paquete spa Monterrey",
   ],
   alternates: { canonical: "https://eloher.com.mx/servicios" },
@@ -42,7 +39,7 @@ const categories = [
     services: [
       {
         name: "Détox Facial",
-        desc: "Elimina impurezas, piel más clara y saludable.",
+        desc: "Limpieza profunda para una piel que se siente fresca y luminosa.",
         duration: "50 min",
         price: "$420",
         tag: null,
@@ -63,7 +60,7 @@ const categories = [
       },
       {
         name: "Beauty Lift",
-        desc: "Combina el exclusivo masaje japonés Kobido con radiofrecuencia para mejorar la firmeza, estimular la producción de colágeno y redefinir el contorno facial.",
+        desc: "Combina el masaje japonés Kobido con radiofrecuencia para una piel que se siente más firme y un rostro con aspecto descansado.",
         duration: "80 min",
         price: "$650",
         tag: "Premium",
@@ -93,7 +90,7 @@ const categories = [
       },
       {
         name: "Drenaje Linfático",
-        desc: "Promueve una sensación de ligereza en todo el cuerpo, favoreciendo la eliminación de toxinas.",
+        desc: "Promueve una sensación de ligereza en todo el cuerpo.",
         duration: "60 min",
         price: "$480",
         tag: "Presión suave",
@@ -112,7 +109,7 @@ const categories = [
     label: "Tratamientos Corporales",
     title: "Tratamientos Corporales",
     intro:
-      "Protocolos de aparatología y modelación corporal diseñados para resultados visibles y duraderos. Reafirma, reduce y redefine tu figura.",
+      "Protocolos de aparatología por sesiones, enfocados en firmeza y contorno.",
     services: [
       {
         name: "Contorno Facial Perfecto",
@@ -123,7 +120,7 @@ const categories = [
       },
       {
         name: "Reductivo Abdomen y Laterales",
-        desc: "Reduce medidas, reafirma y tonifica tu silueta con tecnología de aparatología avanzada.",
+        desc: "Protocolo de 6 sesiones de aparatología para abdomen y laterales, enfocado en firmeza y contorno.",
         duration: "6 sesiones",
         price: "$2,100",
         tag: "Paquete",

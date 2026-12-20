@@ -13,9 +13,9 @@ export type Post = {
 export const posts: Post[] = [
   {
     slug: "beneficios-drenaje-linfatico",
-    title: "Drenaje linfático: beneficios reales que van más allá de la relajación",
+    title: "Drenaje linfático: lo que sí hace y lo que no",
     excerpt:
-      "Descubre por qué el drenaje linfático es uno de los tratamientos más solicitados en EloHer y qué cambios puedes esperar desde la primera sesión.",
+      "Qué dice la evidencia sobre el drenaje linfático: para quién sí sirve, lo que no hace y cuándo no se recomienda. Con fuentes.",
     date: "2026-06-20",
     category: "Masajes",
     readTime: "5 min",
@@ -24,44 +24,49 @@ export const posts: Post[] = [
     imageAlt: "Masaje de drenaje linfático en spa boutique Monterrey",
     content: `
 <h2>¿Qué es el drenaje linfático?</h2>
-<p>El drenaje linfático es una técnica de masaje suave que estimula el sistema linfático — la red de vasos y ganglios que transporta la linfa a través del cuerpo. A diferencia de un masaje de tejido profundo, sus movimientos son lentos, rítmicos y de muy baja presión, siguiendo el recorrido natural de los ganglios linfáticos.</p>
-<p>Aunque suena técnico, la experiencia es profundamente relajante. Muchas clientas de EloHer nos dicen que es uno de los tratamientos más tranquilizantes que han vivido.</p>
+<p>El drenaje linfático es una técnica de masaje suave que estimula el sistema linfático — la red de vasos y ganglios que transporta la linfa a través del cuerpo. A diferencia de un masaje de tejido profundo, sus movimientos son suaves y de poca presión, siguiendo el recorrido natural de los ganglios linfáticos.</p>
+<p>Es una de las técnicas más buscadas, y también de las que más promesas cargan. Aquí te contamos qué dice la evidencia, con fuentes.</p>
 
-<h2>Beneficios comprobados del drenaje linfático</h2>
+<h2>Lo que sí hace</h2>
 
-<h3>1. Reduce la hinchazón y retención de líquidos</h3>
-<p>Este es el beneficio más visible. El masaje linfático activa el flujo de líquidos estancados, reduciendo esa sensación de pesadez en piernas, abdomen y rostro. Muchas clientas notan la diferencia desde la primera sesión.</p>
+<h3>1. Es parte del tratamiento del linfedema</h3>
+<p>El linfedema es una hinchazón crónica que aparece cuando el sistema linfático está dañado, por ejemplo después de una cirugía por cáncer de mama. Primero lo tiene que confirmar tu médico. Si lo confirma, el drenaje manual forma parte del tratamiento, junto con la compresión, y lo da un terapeuta certificado. Una revisión Cochrane de 2015 encontró que es seguro y que, sumado a la compresión, puede reducir un poco más la hinchazón. Los estudios eran pequeños.</p>
 
-<h3>2. Elimina toxinas acumuladas</h3>
-<p>El sistema linfático es uno de los principales filtros del cuerpo. Cuando se activa correctamente, acelera la eliminación de desechos celulares y toxinas que el cuerpo tarda más tiempo en procesar de manera natural.</p>
+<h3>2. Puede bajar la hinchazón, por un rato</h3>
+<p>Puede dar sensación de ligereza y hacer que la zona se vea menos inflamada. El efecto es temporal. Si la hinchazón es en una sola pierna, duele o empezó de repente, no te des masaje y ve al médico ese mismo día: puede ser un coágulo.</p>
 
-<h3>3. Mejora la circulación y reduce la celulitis</h3>
-<p>Al estimular el flujo linfático, se favorece también la circulación sanguínea. Esto se traduce en piel con mejor tono, menos celulitis visible y mayor sensación de ligereza en todo el cuerpo.</p>
+<h3>3. Relaja</h3>
+<p>Es un masaje suave, de poca presión, que ayuda a que el cuerpo se calme. Es de lo poco que sí se ha observado en personas sanas.</p>
 
-<h3>4. Refuerza el sistema inmune</h3>
-<p>Los ganglios linfáticos son centros de defensa del organismo. Un sistema linfático activo responde mejor ante infecciones y procesos inflamatorios, especialmente en temporadas de alta demanda física o emocional.</p>
-
-<h3>5. Relajación profunda del sistema nervioso</h3>
-<p>El ritmo lento y sostenido del masaje activa el sistema nervioso parasimpático — el estado de "reposo y recuperación". Es ideal en épocas de estrés alto o cuando el cuerpo necesita desconectarse por completo.</p>
-
-<h2>¿Para quién es ideal?</h2>
-<p>El drenaje linfático es especialmente recomendado para:</p>
+<h2>Lo que no hace</h2>
 <ul>
-  <li>Personas con retención de líquidos o sensación de piernas pesadas</li>
-  <li>Quienes están en un proceso de pérdida de peso o contorno corporal</li>
-  <li>Personas con estrés crónico o dificultad para dormir</li>
-  <li>Recuperación postoperatoria (bajo indicación médica)</li>
-  <li>Quienes buscan potenciar los resultados de tratamientos reductivos</li>
+  <li><strong>No adelgaza.</strong> No quita grasa ni te baja de peso.</li>
+  <li><strong>No "desintoxica".</strong> No hay evidencia de que saque toxinas: tu cuerpo ya lo hace solo.</li>
+  <li><strong>No sube las defensas.</strong> En personas sanas no hay evidencia de eso.</li>
 </ul>
 
-<h2>¿Cuántas sesiones necesitas?</h2>
-<p>Depende de tu objetivo. Para bienestar general y relajación, una sesión mensual es suficiente para mantener el sistema linfático activo. Si buscas resultados más específicos — reducción de medidas, mejora de circulación o recuperación — recomendamos un plan de 4 a 8 sesiones con frecuencia semanal o quincenal.</p>
-<p>En EloHer hacemos una valoración inicial para recomendarte el plan que más se adapta a tu cuerpo y metas.</p>
+<h2>¿Cuándo no se recomienda?</h2>
+<p>No te lo hagas si tienes coágulos, trombosis, infección (también en la piel) o fiebre. Tampoco se hace sobre un tumor ni sobre piel dañada por la radioterapia.</p>
+<p>Primero consulta a tu médico si tienes cáncer, enfermedad del corazón o de los riñones, si estás embarazada o si tuviste un derrame o una embolia cerebral.</p>
 
-<h2>Drenaje linfático en EloHer Spa, Monterrey</h2>
-<p>Nuestro tratamiento de Drenaje Linfático está disponible de lunes a sábado en Monterrey. Trabajamos con técnicas especializadas en un ambiente diseñado para que te desconectes por completo.</p>
-<p>¿Tienes dudas sobre si es el tratamiento indicado para ti? Escríbenos por WhatsApp — con gusto te asesoramos sin compromiso.</p>
-<p><a href="/servicios#masajes">Ver todos nuestros masajes y precios →</a></p>
+<h2>¿Para quién sí es buena idea?</h2>
+<ul>
+  <li>Si buscas un masaje suave y relajante.</li>
+  <li>Si sientes las piernas pesadas al final del día y quieres alivio por un rato. Si te pasa seguido, coméntalo con tu médico.</li>
+  <li>Después de una cirugía, solo si tu médico lo indica.</li>
+</ul>
+
+<h2>Fuentes</h2>
+<ul>
+  <li><a href="https://www.uclahealth.org/news/article/lymphatic-drainage-massage-separating-fact-fiction" target="_blank" rel="noopener noreferrer">UCLA Health — Lymphatic drainage massage: separating fact from fiction (enero 2026)</a></li>
+  <li><a href="https://my.clevelandclinic.org/health/treatments/21768-lymphatic-drainage-massage" target="_blank" rel="noopener noreferrer">Cleveland Clinic — Lymphatic drainage massage (2024)</a></li>
+  <li><a href="https://www.cochrane.org/evidence/CD003475_manual-lymphatic-drainage-lymphedema-following-breast-cancer-treatment" target="_blank" rel="noopener noreferrer">Revisión Cochrane — Drenaje linfático manual para linfedema después del tratamiento de cáncer de mama (2015)</a></li>
+  <li><a href="https://www.nhs.uk/conditions/oedema/" target="_blank" rel="noopener noreferrer">NHS — Swollen ankles, feet and legs (2026)</a></li>
+  <li><a href="https://www2.healthservice.hse.ie/files/174/" target="_blank" rel="noopener noreferrer">HSE Irlanda — All-Ireland Lymphoedema Guidelines (2022)</a></li>
+</ul>
+
+<p>¿Tienes dudas sobre si es para ti? Escríbenos por WhatsApp.</p>
+<p><a href="/servicios#masajes">Ver nuestros masajes →</a></p>
     `,
   },
   {
@@ -113,7 +118,6 @@ export const posts: Post[] = [
 <p>Si es tu primer facial o llevas tiempo sin hacerte uno, no te preocupes: el resultado se nota desde la primera sesión.</p>
 
 <h2>Agenda tu facial en EloHer Spa, Monterrey</h2>
-<p>Atendemos en Monterrey de lunes a viernes de 8:30 am a 7:00 pm y sábados de 9:00 am a 4:00 pm.</p>
 <p>¿No sabes cuál elegir? Escríbenos por WhatsApp — con gusto te hacemos una recomendación personalizada sin ningún compromiso.</p>
 <p><a href="/servicios#faciales">Ver todos nuestros faciales y precios →</a></p>
     `,

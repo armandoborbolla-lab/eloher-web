@@ -86,17 +86,7 @@ export default function Footer() {
             </svg>
             EloHer Spa
           </a>
-          <div className="mt-2">
-            <p
-              className="text-[9px] tracking-[0.3em] uppercase text-gold mb-2"
-              style={{ fontFamily: "var(--font-montserrat), sans-serif" }}
-            >
-              Horarios
-            </p>
-            <p className="text-sm text-white/55">Lun – Vie: 8:30 am – 7:00 pm</p>
-            <p className="text-sm text-white/55">Sábado: 9:00 am – 4:00 pm</p>
-            <p className="text-sm text-white/55">Domingo: Bajo reservación</p>
-          </div>
+          <p className="mt-2 text-sm text-white/55">Atención con cita previa.</p>
         </div>
       </div>
 
