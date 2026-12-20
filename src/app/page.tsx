@@ -70,7 +70,7 @@ const featuredServices = [
   {
     num: "03",
     name: "Tratamientos Corporales",
-    description: "Exfoliaciones, envolturas y rituales que cuidan tu piel de pies a cabeza con resultados visibles.",
+    description: "Exfoliaciones, envolturas y rituales que cuidan tu piel de pies a cabeza.",
     href: "/servicios#corporales",
     image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=900&h=600&fit=crop",
     alt: "Tratamientos corporales y drenaje linfático en EloHer Spa Monterrey",
@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto dura una sesión de facial o masaje?",
-    a: "Depende del tratamiento: los faciales tienen una duración de 60 a 90 minutos y los masajes de 45 a 75 minutos. Los tratamientos corporales pueden extenderse hasta 90 minutos. Al agendar tu cita te confirmamos el tiempo exacto para que puedas organizarte con calma.",
+    a: "Cada tratamiento trae su duración en Servicios. Al agendar te confirmamos el tiempo exacto.",
   },
   {
     q: "¿Aceptan tarjetas de crédito o débito?",

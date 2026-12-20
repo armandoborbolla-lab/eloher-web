@@ -94,11 +94,11 @@ export const posts: Post[] = [
 <h2>¿Qué facial va con cada tipo de piel?</h2>
 
 <h3>Facial Détox — para piel grasa o con impurezas</h3>
-<p>Si tu piel acumula grasa, tiene puntos negros frecuentes o se ve apagada, el Facial Détox es tu mejor opción. Combina limpieza profunda, extracción de impurezas y activos purificantes que equilibran la producción de sebo sin resecar la piel. El resultado es una piel más clara, unificada y visiblemente más saludable.</p>
+<p>Si tu piel acumula grasa, tiene puntos negros frecuentes o se ve apagada, el Facial Détox es tu mejor opción. Combina limpieza profunda, extracción de impurezas y activos purificantes que equilibran la producción de sebo sin resecar la piel. Para una piel que se siente fresca y luminosa.</p>
 <p><strong>Duración: 50 min | Precio: $420</strong></p>
 
 <h3>Facial de Hidratación Profunda — para piel seca o deshidratada</h3>
-<p>La falta de hidratación se nota en opacidad, tirantes y líneas finas que aparecen antes de tiempo. Este facial trabaja con activos humectantes que restauran la barrera cutánea desde adentro. Al salir, la piel se siente suave, luminosa y notablemente más joven — el cambio es inmediato.</p>
+<p>La falta de hidratación se nota en opacidad, tirantes y líneas finas que aparecen antes de tiempo. Este facial trabaja con activos humectantes que restauran la barrera cutánea desde adentro. Al salir, la piel se siente suave y luminosa.</p>
 <p><strong>Duración: 60 min | Precio: $490</strong></p>
 
 <h3>Facial Vitamínico — para piel apagada o con manchas</h3>
@@ -106,7 +106,7 @@ export const posts: Post[] = [
 <p><strong>Duración: 50 min | Precio: $350</strong></p>
 
 <h3>Beauty Lift — para piel madura o con pérdida de firmeza</h3>
-<p>A partir de los 30 años, la producción de colágeno disminuye gradualmente. El Beauty Lift combina técnicas de estimulación y activos reafirmantes para contrarrestar esa pérdida, dejando la piel visiblemente más firme, definida y con mejor contorno facial.</p>
+<p>Combina el masaje japonés Kobido con radiofrecuencia para una piel que se siente más firme y un rostro con aspecto descansado.</p>
 <p><strong>Duración: 75 min | Precio: $650</strong></p>
 
 <h2>¿Y si tengo piel mixta o sensible?</h2>
@@ -114,8 +114,8 @@ export const posts: Post[] = [
 <p>Para piel sensible, el Facial de Hidratación Profunda es generalmente el punto de partida más seguro, usando productos formulados para no generar reacciones ni irritación.</p>
 
 <h2>¿Con qué frecuencia hacer un facial?</h2>
-<p>Lo ideal es cada 3 a 4 semanas — el tiempo que tarda la piel en completar su ciclo de renovación celular. Con esa frecuencia, los resultados se acumulan visita a visita y la piel mantiene su equilibrio entre sesiones.</p>
-<p>Si es tu primer facial o llevas tiempo sin hacerte uno, no te preocupes: el resultado se nota desde la primera sesión.</p>
+<p>Lo ideal es cada 3 a 4 semanas — el tiempo que tarda la piel en completar su ciclo de renovación celular. Con esa frecuencia, la piel mantiene su equilibrio entre sesiones.</p>
+<p>Si es tu primer facial o llevas tiempo sin hacerte uno, no te preocupes: te orientamos para elegir el indicado.</p>
 
 <h2>Agenda tu facial en EloHer Spa, Monterrey</h2>
 <p>¿No sabes cuál elegir? Escríbenos por WhatsApp — con gusto te hacemos una recomendación personalizada sin ningún compromiso.</p>
