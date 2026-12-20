@@ -10,7 +10,7 @@ export default function Footer() {
           <Image src="/logo-horizontal.png" alt="EloHer" width={160} height={52} className="object-contain" />
           <div className="h-px w-10 bg-gold/30 my-1" />
           <p className="text-sm leading-relaxed text-white/55 max-w-xs">
-            Un refugio de paz y renovación donde cada visita transforma tu cuerpo, mente y espíritu.
+            Un spa boutique para cuidarte con calma.
           </p>
         </div>
 

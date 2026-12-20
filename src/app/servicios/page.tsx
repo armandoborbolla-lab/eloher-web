@@ -35,7 +35,7 @@ const categories = [
     label: "Faciales",
     title: "Faciales",
     intro:
-      "Tratamientos especializados para cada tipo de piel. Desde limpieza profunda hasta técnicas de última generación para una piel luminosa, firme e hidratada.",
+      "Tratamientos para cada tipo de piel, desde una limpieza profunda hasta rituales de hidratación, para una piel que se siente luminosa e hidratada.",
     services: [
       {
         name: "Détox Facial",
@@ -46,7 +46,7 @@ const categories = [
       },
       {
         name: "Hidratación Profunda",
-        desc: "Reduce la apariencia de líneas finas, aumenta la hidratación y suavidad del rostro.",
+        desc: "Hidratación intensa para un rostro que se siente suave y cómodo.",
         duration: "70 min",
         price: "$490",
         tag: null,
@@ -72,7 +72,7 @@ const categories = [
     label: "Masajes",
     title: "Masajes",
     intro:
-      "Cada masaje está cuidadosamente diseñado para liberar tensiones, mejorar la circulación y llevarte a un estado de relajación profunda.",
+      "Cada masaje está cuidadosamente diseñado para liberar tensiones y llevarte a un estado de relajación profunda.",
     services: [
       {
         name: "Masaje Aromaterapéutico",
@@ -228,7 +228,7 @@ export default function ServiciosPage() {
                 <div className="flex items-center gap-3 justify-center md:justify-start mb-3">
                   <LotusSmall />
                   <p
-                    className="text-[10px] tracking-[0.4em] uppercase text-gold"
+                    className="text-[11px] tracking-[0.4em] uppercase text-gold-deep"
                     style={{ fontFamily: "var(--font-montserrat), sans-serif" }}
                   >
                     {cat.label}
@@ -254,20 +254,24 @@ export default function ServiciosPage() {
                 {cat.services.map((svc) => (
                   <div
                     key={svc.name}
-                    className="bg-white p-6 flex flex-col gap-3 border-t-2 border-sage/30 hover:border-gold transition-all duration-300 hover:shadow-md hover:-translate-y-1 relative"
+                    className="bg-white p-6 flex flex-col gap-3 border-t-2 border-sage/30 hover:border-gold transition-all duration-300 hover:shadow-md hover:-translate-y-1"
                   >
-                    {/* Badge */}
-                    {svc.tag && (
-                      <span
-                        className="absolute top-4 right-4 px-2.5 py-1 bg-beige text-[9px] tracking-[0.15em] uppercase text-taupe rounded-full"
-                        style={{ fontFamily: "var(--font-montserrat), sans-serif" }}
-                      >
-                        {svc.tag}
-                      </span>
+                    {/* Etiqueta en su propio renglón; si alguna tarjeta de la categoría lleva, desde sm se reserva el renglón en todas para que los nombres queden alineados en la fila */}
+                    {cat.services.some((s) => s.tag) && (
+                      <div className={`h-6 items-start ${svc.tag ? "flex" : "hidden sm:flex"}`}>
+                        {svc.tag && (
+                          <span
+                            className="px-2.5 py-1 bg-beige text-[9px] tracking-[0.15em] uppercase text-taupe rounded-full whitespace-nowrap"
+                            style={{ fontFamily: "var(--font-montserrat), sans-serif" }}
+                          >
+                            {svc.tag}
+                          </span>
+                        )}
+                      </div>
                     )}
 
                     <h3
-                      className="text-xl text-olive pr-16"
+                      className="text-xl text-olive"
                       style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontWeight: 500 }}
                     >
                       {svc.name}

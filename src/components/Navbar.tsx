@@ -10,7 +10,6 @@ const links = [
   { href: "/servicios", label: "Servicios" },
   { href: "/blog", label: "Blog" },
   { href: "/#por-que", label: "Por qué Eloher" },
-  { href: "/#espacio", label: "El Espacio" },
 ];
 
 

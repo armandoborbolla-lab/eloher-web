@@ -47,10 +47,12 @@ function PillarIcon({ type }: { type: "heart" | "shield" | "leaf" | "sparkle" })
   );
 }
 
+/* Sección «El espacio»: oculta mientras no haya local abierto. */
+const MOSTRAR_ESPACIO = false;
+
 /* ── Datos ── */
 const featuredServices = [
   {
-    num: "01",
     name: "Faciales & Skincare",
     description: "Limpiezas profundas, hidratación y tratamientos personalizados para una piel luminosa y saludable.",
     href: "/servicios#faciales",
@@ -59,7 +61,6 @@ const featuredServices = [
     tags: ["Limpieza facial", "Hidratación", "Envejecer bien"],
   },
   {
-    num: "02",
     name: "Masajes & Relajación",
     description: "Terapias para liberar tensión, reconectar cuerpo y mente, y devolverte la calma profunda.",
     href: "/servicios#masajes",
@@ -68,7 +69,6 @@ const featuredServices = [
     tags: ["Relajante", "Descontracturante", "Aromaterapia"],
   },
   {
-    num: "03",
     name: "Tratamientos Corporales",
     description: "Exfoliaciones, envolturas y rituales que cuidan tu piel de pies a cabeza.",
     href: "/servicios#corporales",
@@ -108,10 +108,10 @@ const faqSchema = {
 };
 
 const pillars: { title: string; desc: string; icon: "heart" | "shield" | "leaf" | "sparkle" }[] = [
-  { title: "Cálida y Cercana", desc: "Te recibimos como en casa, con atención personalizada desde el primer momento.", icon: "heart" },
-  { title: "Profesional y Confiable", desc: "Terapeutas certificadas con años de experiencia en bienestar y belleza.", icon: "shield" },
-  { title: "Natural y Consciente", desc: "Productos premium sin parabenos, formulados con activos naturales.", icon: "leaf" },
-  { title: "Elegante y Femenina", desc: "Un espacio diseñado pensando en ti, en cada detalle.", icon: "sparkle" },
+  { title: "Cálida y Cercana", desc: "Atención cercana y personalizada desde el primer mensaje.", icon: "heart" },
+  { title: "Profesional y Confiable", desc: "Terapeuta con título y certificación en bienestar y belleza.", icon: "shield" },
+  { title: "Natural y Consciente", desc: "Productos de calidad, elegidos con cuidado.", icon: "leaf" },
+  { title: "Elegante y Femenina", desc: "Cada detalle pensado en ti.", icon: "sparkle" },
 ];
 
 export default function HomePage() {
@@ -181,17 +181,9 @@ export default function HomePage() {
       <section className="py-24 px-6 bg-warm-white">
         <FadeIn>
           <div className="max-w-3xl mx-auto text-center">
-            <p className="text-[10px] tracking-[0.45em] uppercase text-gold mb-4" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
-              Nuestra Filosofía
-            </p>
-            <h2 className="text-4xl md:text-5xl text-olive mb-5" style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontWeight: 400 }}>
+            <h2 className="text-4xl md:text-5xl text-olive mb-7" style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontWeight: 400 }}>
               El arte de cuidarte
             </h2>
-            <div className="flex items-center gap-3 justify-center mb-7">
-              <div className="h-px w-8 bg-gold/50" />
-              <div className="w-1 h-1 rounded-full bg-gold" />
-              <div className="h-px w-8 bg-gold/50" />
-            </div>
             <p className="text-base text-taupe leading-relaxed">
               En EloHer creemos que la belleza y el bienestar van de la mano.
               Cada visita es un ritual diseñado con intención, usando técnicas
@@ -207,7 +199,7 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto">
           <FadeIn>
             <div className="text-center mb-14">
-              <p className="text-[10px] tracking-[0.45em] uppercase text-gold mb-4" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
+              <p className="text-[11px] tracking-[0.45em] uppercase text-gold-deep mb-4" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
                 Lo que ofrecemos
               </p>
               <h2 className="text-4xl md:text-5xl text-olive" style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontWeight: 400 }}>
@@ -232,15 +224,6 @@ export default function HomePage() {
                       className="object-cover group-hover:scale-105 transition-transform duration-700"
                       sizes="(max-width: 768px) 100vw, 33vw"
                     />
-                    {/* Badge número */}
-                    <div
-                      className="absolute top-4 left-4 w-9 h-9 rounded-full flex items-center justify-center"
-                      style={{ background: "rgba(46,57,40,0.85)" }}
-                    >
-                      <span className="text-[11px] text-white tracking-wider" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
-                        {svc.num}
-                      </span>
-                    </div>
                   </div>
 
                   {/* Contenido */}
@@ -293,51 +276,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══ QUOTE ═══ */}
-      <section
-        className="py-24 px-6 relative overflow-hidden"
-        style={{ background: "linear-gradient(135deg, #2e3928 0%, #3D4A35 100%)" }}
-        id="por-que"
-      >
-        <span
-          className="absolute -top-4 left-6 text-[180px] leading-none text-white/5 select-none pointer-events-none"
-          style={{ fontFamily: "Georgia, serif" }}
-        >
-          &ldquo;
-        </span>
-        <span
-          className="absolute -bottom-10 right-6 text-[180px] leading-none text-white/5 select-none pointer-events-none"
-          style={{ fontFamily: "Georgia, serif" }}
-        >
-          &rdquo;
-        </span>
-        <FadeIn>
-          <div className="max-w-3xl mx-auto text-center">
-            <div className="flex justify-center mb-6">
-              <Image src="/isotipo.png" alt="EloHer" width={280} height={280} className="object-contain" />
-            </div>
-            <blockquote
-              className="text-3xl md:text-4xl text-white italic leading-relaxed mb-6"
-              style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontWeight: 300 }}
-            >
-              "Confianza, belleza y equilibrio en tu piel."
-            </blockquote>
-            <div className="flex items-center gap-3 justify-center mb-4">
-              <div className="h-px w-8 bg-gold/50" />
-              <div className="w-1 h-1 rounded-full bg-gold" />
-              <div className="h-px w-8 bg-gold/50" />
-            </div>
-            <cite
-              className="text-[10px] tracking-[0.4em] uppercase text-gold not-italic"
-              style={{ fontFamily: "var(--font-montserrat), sans-serif" }}
-            >
-              EloHer Beauty &amp; Wellness Spa
-            </cite>
-          </div>
-        </FadeIn>
-      </section>
-
-      {/* ═══ EL ESPACIO ═══ */}
+      {/* ═══ EL ESPACIO ═══ (oculto hasta que haya local: MOSTRAR_ESPACIO)
+          Al regresarla, revisar que los fondos sigan alternando (pilares y FAQ). */}
+      {MOSTRAR_ESPACIO && (
       <section className="py-24 px-6 bg-warm-white" id="espacio">
         <div className="max-w-5xl mx-auto">
           <FadeIn>
@@ -412,19 +353,13 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      )}
 
       {/* ═══ PILARES ═══ */}
-      <section className="py-24 px-6 bg-beige" id="por-que">
+      <section className="py-24 px-6 bg-warm-white" id="por-que">
         <div className="max-w-5xl mx-auto">
           <FadeIn>
             <div className="text-center mb-16">
-              <div className="flex items-center gap-4 justify-center mb-4">
-                <div className="h-px w-10 bg-gold/40" />
-                <p className="text-[10px] tracking-[0.45em] uppercase text-gold" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
-                  La experiencia EloHer
-                </p>
-                <div className="h-px w-10 bg-gold/40" />
-              </div>
               <h2 className="text-4xl md:text-5xl text-olive" style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontWeight: 400 }}>
                 ¿Por qué elegirnos?
               </h2>
@@ -458,7 +393,7 @@ export default function HomePage() {
       </section>
 
       {/* ═══ PREGUNTAS FRECUENTES ═══ */}
-      <section className="py-24 px-6 bg-warm-white">
+      <section className="py-24 px-6 bg-beige">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -466,13 +401,6 @@ export default function HomePage() {
         <div className="max-w-2xl mx-auto">
           <FadeIn>
             <div className="text-center mb-14">
-              <div className="flex items-center gap-4 justify-center mb-4">
-                <div className="h-px w-10 bg-gold/40" />
-                <p className="text-[10px] tracking-[0.45em] uppercase text-gold" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
-                  Resolvemos tus dudas
-                </p>
-                <div className="h-px w-10 bg-gold/40" />
-              </div>
               <h2 className="text-4xl md:text-5xl text-olive" style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontWeight: 400 }}>
                 Preguntas Frecuentes
               </h2>
@@ -513,14 +441,11 @@ export default function HomePage() {
         style={{ background: "linear-gradient(160deg, #2e3928 0%, #3D4A35 100%)" }}
       >
         <FadeIn>
-          <p className="text-[10px] tracking-[0.5em] uppercase text-gold mb-4" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
-            Comienza hoy
-          </p>
           <h2 className="text-4xl md:text-5xl text-white italic mb-6" style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontWeight: 300 }}>
             Regálate un momento de bienestar
           </h2>
           <p className="text-white/65 text-sm mb-10 max-w-md mx-auto" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
-            Agenda tu cita o escríbenos. Estamos listas para recibirte.
+            Agenda tu cita o escríbenos. Te respondemos por WhatsApp.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a

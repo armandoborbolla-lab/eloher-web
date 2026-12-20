@@ -93,7 +93,7 @@ export default function ContactoPage() {
                   <div key={item.label} className="flex gap-4">
                     <span className="text-xl mt-0.5">{item.icon}</span>
                     <div>
-                      <p className="text-xs tracking-widest uppercase text-gold mb-1">
+                      <p className="text-xs tracking-widest uppercase text-gold-deep mb-1">
                         {item.label}
                       </p>
                       {item.href ? (
